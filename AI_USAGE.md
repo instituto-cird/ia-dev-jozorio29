@@ -46,6 +46,22 @@ Fuente: Feng, K. J. K., McDonald, D. W. y Zhang, A. X. (2025). *Levels of Autono
 <!-- Copiar el bloque de la entrada para cada nueva (001, 002…) -->
 
 ---
+### Entrada 001 · Módulo 1 · Política de autonomía del agente
+
+| Campo | Detalle |
+|---|---|
+| Fecha | 2026-12-12 |
+| Herramienta | ChatGPT / Codex |
+| Nivel de autonomía | Nivel 2 - Colaborador |
+| Para qué se usó | Orientación para diseñar una política de autonomía para LegacyPay. |
+| Qué hizo la IA | Explicó los niveles de autonomía, sugirió reglas de permisos, ayudó a interpretar las pruebas automatizadas y a diagnosticar el error W292. |
+| Qué hice personalmente | Definí los permisos del agente, configuré los archivos y ejecuté las pruebas desde la terminal. |
+| Cómo se verificó | Ejecución de pytest con 8 pruebas superadas y 7 omitidas. Revisión de la configuración y ejecución de Ruff. |
+| Qué decisión fue propia | Elegir el nivel 4 de autonomía para LegacyPay y definir qué acciones permitir, supervisar y prohibir. |
+| Commit o PR | Pendiente |
+**Mi hipótesis antes de pedir:** Pensaba que podía darle al agente cierta libertad para realizar tareas repetitivas sin necesidad de supervisar cada paso, manteniendo el control sobre las acciones que pudieran poner en riesgo los datos de LegacyPay.
+**Una cosa que el agente no verificó:** Tuve que verificar las resultados de las pruebas automatizadas 
+**Decisiones y supuestos del agente que acepté:** Acepté la recomendación de permitir la ejecución automática de pytest y Ruff.
 
 ## Resumen por laboratorio
 
