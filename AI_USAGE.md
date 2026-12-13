@@ -43,6 +43,20 @@ Fuente: Feng, K. J. K., McDonald, D. W. y Zhang, A. X. (2025). *Levels of Autono
 | Qué decisión fue propia | |
 | Commit o PR | |
 
+### Entrada 002 · Lab 1 · Comparación de modelos de IA
+
+| Campo | Detalle |
+|---|---|
+| Fecha | 2026-12-13 |
+| Herramienta | ChatGPT / Codex |
+| Nivel de autonomía | Nivel 2 - Colaborador |
+| Para qué se usó | Orientación para comprender y desarrollar las actividades del laboratorio. |
+| Qué hizo la IA | Explicó la estructura del proyecto, la configuración del entorno, la gestión de dependencias y la estructura del archivo DECISION.md. |
+| Qué hice personalmente | Ejecuté los comandos, configuré el entorno y realicé las corridas de los modelos. |
+| Cómo se verificó | Mediante la revisión de los archivos generados y los resultados obtenidos en la terminal. |
+| Qué decisión fue propia | Ejecutar las configuraciones propuestas y revisar personalmente los resultados antes de seleccionar un modelo. |
+| Commit o PR | Pendiente |
+
 <!-- Copiar el bloque de la entrada para cada nueva (001, 002…) -->
 
 ---
